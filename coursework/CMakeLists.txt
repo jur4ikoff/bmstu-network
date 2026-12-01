@@ -8,12 +8,11 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(webserver
     src/main.cpp
-    src/webserver/tcp_listener.cpp
 )
 
-target_include_directories(webserver
-    PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/src"
-)
+# target_include_directories(webserver
+    # PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/src"
+# )
 
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|GNU")
     target_compile_options(webserver PRIVATE -Wall -Wextra -Wpedantic)
