@@ -1,0 +1,52 @@
+\usepackage{cmap}
+\usepackage{anyfontsize}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,russian]{babel}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{ragged2e}
+
+% Computer Modern, как в основном тексте РПЗ.
+\renewcommand{\rmdefault}{cmr}
+\usefonttheme{serif,professionalfonts}
+
+% Заголовки 14 pt, подзаголовки и основной текст 12 pt.
+\makeatletter
+\renewcommand{\normalsize}{\@setfontsize\normalsize{12pt}{14.4pt}}
+\makeatother
+\normalsize
+
+\definecolor{navy}{HTML}{142941}
+\definecolor{teal}{HTML}{096759}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{page number in head/foot}[pagenumber]
+\setbeamertemplate{itemize item}[circle]
+\setbeamertemplate{note page}[compressed]
+\setbeamercolor{normal text}{fg=navy,bg=white}
+\setbeamercolor{frametitle}{fg=navy}
+\setbeamercolor{title}{fg=navy}
+\setbeamercolor{structure}{fg=teal}
+\setbeamerfont{frametitle}{series=\bfseries,size={\fontsize{14pt}{16.8pt}}}
+\setbeamerfont{title}{series=\bfseries,size={\fontsize{14pt}{16.8pt}}}
+\setbeamerfont{framesubtitle}{size=\normalsize}
+\setbeamerfont{footline}{size=\normalsize}
+\setbeamerfont{page number in head/foot}{size=\normalsize}
+\setbeamerfont{caption}{size=\normalsize}
+\setbeamerfont{itemize/enumerate body}{size=\normalsize}
+\setbeamerfont{note page}{size=\normalsize}
+\newcommand{\methodheading}[1]{{\usebeamerfont{framesubtitle}\bfseries#1\par}\smallskip}
+\AtBeginEnvironment{tabularx}{\normalfont}
+\setbeamersize{text margin left=8mm,text margin right=8mm}
+
+\setbeamertemplate{frametitle}{%
+    \vspace*{5mm}%
+    \begin{beamercolorbox}[wd=\textwidth]{frametitle}%
+        \usebeamerfont{frametitle}\raggedright\strut\insertframetitle\par
+        \ifx\insertframesubtitle\empty\else
+            {\usebeamerfont{framesubtitle}\usebeamercolor[fg]{framesubtitle}\strut\insertframesubtitle\par}%
+        \fi
+    \end{beamercolorbox}%
+}

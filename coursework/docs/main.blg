@@ -1,0 +1,55 @@
+This is BibTeX, Version 0.99d (TeX Live 2025)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+A level-1 auxiliary file: report/01-referat.aux
+A level-1 auxiliary file: report/02-abbreviation.aux
+A level-1 auxiliary file: report/03-introduction.aux
+A level-1 auxiliary file: report/04-analytical.aux
+A level-1 auxiliary file: report/05-compare.aux
+A level-1 auxiliary file: report/06-conclusion.aux
+A level-1 auxiliary file: report/07-bibliography.aux
+The style file: modified-utf8gost705u.bst
+A level-1 auxiliary file: report/08-appendix-1.aux
+Database file #1: bibliography.bib
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+You've used 19 entries,
+            3002 wiz_defined-function locations,
+            799 strings with 10976 characters,
+and the built_in function-call counts, 5648 in all, are:
+= -- 870
+> -- 173
+< -- 9
++ -- 60
+- -- 41
+* -- 269
+:= -- 620
+add.period$ -- 84
+call.type$ -- 19
+change.case$ -- 0
+chr.to.int$ -- 0
+cite$ -- 19
+duplicate$ -- 224
+empty$ -- 531
+format.name$ -- 41
+if$ -- 1562
+int.to.chr$ -- 0
+int.to.str$ -- 19
+missing$ -- 0
+newline$ -- 117
+num.names$ -- 37
+pop$ -- 114
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 181
+stack$ -- 0
+substring$ -- 144
+swap$ -- 156
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 0
+while$ -- 28
+width$ -- 21
+write$ -- 308

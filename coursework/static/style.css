@@ -1,0 +1,24 @@
+:root {
+  color-scheme: dark;
+  --accent: #8561df;
+  font: 1.05rem/1.6 system-ui, sans-serif;
+  color: #f2f2f2;
+  background: #000;
+}
+
+body { margin: 0; }
+main { width: min(50rem, calc(100% - 3rem)); margin: clamp(2rem, 7vw, 5rem) auto; }
+header { margin-bottom: 3rem; }
+header p { max-width: 40rem; color: #c9c9c9; }
+.course { color: var(--accent); }
+h1 { font-size: clamp(2.4rem, 7vw, 5rem); line-height: 1.06; margin: .35em 0; }
+h2 { font-size: 1.6rem; margin-block: 0 1rem; }
+h3 { font-size: 1.15rem; margin-block: 0 .4rem; }
+ol { padding-inline-start: 1.7rem; }
+li { border-top: 1px solid #363636; padding: 1.2rem 0 1.2rem .4rem; }
+li::marker { color: var(--accent); font-weight: 700; }
+li p { margin: 0; color: #c9c9c9; overflow-wrap: anywhere; }
+code, kbd, a { color: var(--accent); }
+a { text-underline-offset: .2em; }
+pre { overflow-x: auto; margin: .9rem 0; padding: 1rem; background: #141414; border: 1px solid #363636; border-radius: .4rem; }
+pre code { color: #f2f2f2; }

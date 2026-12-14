@@ -1,0 +1,179 @@
+\begin{thebibliography}{10}
+\def\selectlanguageifdefined#1{
+\expandafter\ifx\csname date#1\endcsname\relax
+\else\language\csname l@#1\endcsname\fi}
+\ifx\undefined\url\def\url#1{{\small #1}}\else\fi
+\ifx\undefined\BibUrl\def\BibUrl#1{\url{#1}}\else\fi
+\ifx\undefined\BibAnnote\long\def\BibAnnote#1{(#1)}\else\fi
+\ifx\undefined\BibEmph\def\BibEmph#1{\emph{#1}}\else\fi
+
+\bibitem{ryndina-llm}
+\selectlanguageifdefined{russian}
+Рындина~Светлана~Валентиновна.
+  Интеллектуальные информационные системы
+  и технологии. Большие языковые модели.
+  Промпт-инжиниринг и интеллектуальные
+  агенты: учебное пособие.
+\newblock Пенза: Издательство ПГУ, 2025.
+\newblock 92~{с.} -- URL:
+  \url{https://elib.pnzgu.ru/files/eb/RVMjctjVofLp.pdf} (дата
+  обращения: 07.12.2026).
+
+\bibitem{vishnyakova-ai-dictionary}
+\selectlanguageifdefined{russian}
+Вишнякова~В.~В. 318 понятий в технологиях
+  искусственного интеллекта.
+\newblock Алфавитный научно-технический
+  толковый словарь. Вып. 1. Москва.
+\newblock 2026. -- URL: \url{https://tes.hse.ru/mirror/pubs/share/1223896219}
+  (дата обращения: 07.12.2026).
+
+\bibitem{ong-routellm}
+\selectlanguageifdefined{english}
+{RouteLLM}: Learning to Route {LLMs} with Preference Data~/ I.~Ong,
+  A.~Almahairi, V.~Wu et~al.~// The Thirteenth International Conference on
+  Learning Representations.
+\newblock 2025. -- URL:
+  \url{https://proceedings.iclr.cc/paper_files/paper/2025/file/5503a7c69d48a2f86fc00b3dc09de686-Paper-Conference.pdf}
+  (дата обращения: 28.10.2026).
+
+\bibitem{ding-hybrid-llm}
+\selectlanguageifdefined{english}
+{Hybrid LLM}: Cost-Efficient and Quality-Aware Query Routing~/ D.~Ding,
+  A.~Mallick, C.~Wang et~al.~// The Twelfth International Conference on
+  Learning Representations.
+\newblock 2024. -- URL:
+  \url{https://proceedings.iclr.cc/paper_files/paper/2024/file/b47d93c99fa22ac0b377578af0a1f63a-Paper-Conference.pdf}
+  (дата обращения: 06.12.2026).
+
+\bibitem{song-irt-router}
+\selectlanguageifdefined{english}
+{IRT-Router}: Effective and Interpretable Multi-{LLM} Routing via Item Response
+  Theory~/ W.~Song, Z.~Huang, C.~Cheng et~al.~// Proceedings of the 63rd Annual
+  Meeting of the Association for Computational Linguistics (Volume 1: Long
+  Papers).
+\newblock Vienna, Austria: Association for Computational Linguistics, 2025.
+\newblock P.~15629--15644. -- URL:
+  \url{https://aclanthology.org/2025.acl-long.761.pdf} (дата
+  обращения: 28.10.2026).
+
+\bibitem{routellm-github}
+\selectlanguageifdefined{english}
+{LMSYS}. {RouteLLM}: SW Ranking Router.
+\newblock Исходный код, коммит \texttt{0b64fda}. -- URL:
+  \url{https://github.com/lm-sys/RouteLLM/blob/0b64fdafe049e596a3f5657c219329f24af24198/routellm/routers/routers.py#L133-L205}
+  (дата обращения: 07.12.2026).
+
+\bibitem{sorokin-recommender-systems}
+\selectlanguageifdefined{russian}
+Сорокин~А.~Б., Железняк~Л.~М., Семенов~Р.~Э.
+  Рекомендательные системы:
+  анамнестические и модельные методы:
+  учебно-методическое пособие.
+\newblock Москва: РТУ МИРЭА, 2022.
+\newblock 65~{с.} -- URL: \url{https://e.lanbook.com/book/265739} (дата
+  обращения: 07.12.2026).
+
+\bibitem{routellm-causal-code}
+\selectlanguageifdefined{english}
+{LMSYS}. {RouteLLM}: Causal LLM Classifier.
+\newblock Исходный код, коммит \texttt{0b64fda}. -- URL:
+  \url{https://github.com/lm-sys/RouteLLM/blob/0b64fdafe049e596a3f5657c219329f24af24198/routellm/routers/causal_llm/model.py#L19-L31}
+  (дата обращения: 07.12.2026).
+
+\bibitem{litellm-autorouter-classifiers}
+\selectlanguageifdefined{english}
+{LiteLLM}. Choose a classifier.
+\newblock Документация LiteLLM Auto Router SDK. -- URL:
+  \url{https://docs.litellm.ai/docs/autorouter_sdk/classifiers#route-matching-keywords-to-a-tier}
+  (дата обращения: 07.12.2026).
+
+\bibitem{he-debertav3}
+\selectlanguageifdefined{english}
+He~P., Gao~J., Chen~W. {DeBERTaV3}: Improving {DeBERTa} Using {ELECTRA}-Style
+  Pre-Training with Gradient-Disentangled Embedding Sharing~// The Eleventh
+  International Conference on Learning Representations.
+\newblock 2023. -- URL: \url{https://openreview.net/forum?id=sE7-XhLxHA}
+  (дата обращения: 07.12.2026).
+
+\bibitem{nvidia-prompt-task-and-complexity-classifier}
+\selectlanguageifdefined{english}
+{NVIDIA}. {Prompt Task and Complexity Classifier}.
+\newblock Карточка модели на Hugging Face, ревизия
+  \texttt{fea1121}. -- URL:
+  \url{https://huggingface.co/nvidia/prompt-task-and-complexity-classifier/blob/fea1121511eafabaf7dd6fc66863dcb04f74defb/README.md}
+  (дата обращения: 07.12.2026).
+
+\bibitem{openrouter-chat-api}
+\selectlanguageifdefined{english}
+{OpenRouter}. Create a chat completion.
+\newblock Справочник API. -- URL:
+  \url{https://openrouter.ai/docs/api/api-reference/chat/create-a-chat-completion}
+  (дата обращения: 07.12.2026).
+
+\bibitem{openrouter-sticky-routing}
+\selectlanguageifdefined{english}
+{OpenRouter}. The Cheapest Token Is a Cached One: Prompt Caching + Sticky
+  Routing.
+\newblock Блог OpenRouter.
+\newblock 2026.
+\newblock Обновлено 24.09.2026. -- URL:
+  \url{https://openrouter.ai/blog/tutorials/prompt-caching-sticky-routing/}
+  (дата обращения: 07.12.2026).
+
+\bibitem{vllm-automatic-prefix-caching}
+\selectlanguageifdefined{english}
+{vLLM}. Automatic Prefix Caching.
+\newblock Документация vLLM 0.34.0. -- URL:
+  \url{https://docs.vllm.ai/en/v0.34.0/features/automatic_prefix_caching/}
+  (дата обращения: 07.12.2026).
+
+\bibitem{anyscale-quality-router}
+\selectlanguageifdefined{english}
+Almahairi~A. Building an {LLM} Router for High-Quality and Cost-Effective
+  Responses.
+\newblock Блог Anyscale.
+\newblock 2024. -- URL:
+  \url{https://www.anyscale.com/blog/building-an-llm-router-for-high-quality-and-cost-effective-responses}
+  (дата обращения: 29.11.2026).
+
+\bibitem{chen-frugalgpt}
+\selectlanguageifdefined{english}
+Chen~L., Zaharia~M., Zou~J. {FrugalGPT}: How to Use Large Language Models While
+  Reducing Cost and Improving Performance~// Transactions on Machine Learning
+  Research.
+\newblock 2024. -- URL:
+  \url{https://lingjiaochen.com/papers/2024_FrugalGPT_TMLR.pdf} (дата
+  обращения: 06.12.2026).
+
+\bibitem{li-wiserouter}
+\selectlanguageifdefined{english}
+Li~Y., Gao~Z., Lakshmanan~L. V.~S. {WISERouter}: {LLM} Routing with Workload
+  Budget Constraint.
+\newblock Препринт arXiv:2607.23765, версия v1 от 26.07.2026.
+\newblock 2026. -- URL: \url{https://arxiv.org/abs/2607.23765v1} (дата
+  обращения: 07.12.2026).
+
+\bibitem{jiangeng-llm-routing-survey}
+\selectlanguageifdefined{english}
+A Systematic Survey of Large Language Model Routing~/ C.~Jiangeng, X.~Wu,
+  K.~Tan et~al.~// Findings of the Association for Computational Linguistics:
+  {EMNLP} 2026.
+\newblock Budapest, Hungary: Association for Computational Linguistics, 2026.
+\newblock P.~44102--44134.
+\newblock DOI 10.18653/2026.findings-emnlp.2072. -- URL:
+  \url{https://aclanthology.org/2026.findings-emnlp.2072/} (дата
+  обращения: 07.12.2026).
+
+\bibitem{dekoninck-routing-cascading}
+\selectlanguageifdefined{english}
+Dekoninck~J., Baader~M., Vechev~M. A Unified Approach to Routing and Cascading
+  for {LLM}s~// Proceedings of the 42nd International Conference on Machine
+  Learning.
+\newblock Vol.~267.
+\newblock PMLR, 2025.
+\newblock P.~12987--13010. -- URL:
+  \url{https://proceedings.mlr.press/v267/dekoninck25a.html} (дата
+  обращения: 07.12.2026).
+
+\end{thebibliography}

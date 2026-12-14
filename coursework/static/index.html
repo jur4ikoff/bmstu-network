@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTTP-сервер — инструкция</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>HTTP-сервер</h1>
+      <p>Сервер отдаёт файлы из каталога <code>coursework/static</code>.
+        Эта страница <code>index.html</code>.</p>
+    </header>
+    <section aria-labelledby="usage">
+      <h2 id="usage">Как пользоваться</h2>
+      <ol>
+        <li>
+          <h3>Запустить сервер</h3>
+          <p>Открыть терминал в корне репозитория, где находится папка <code>coursework</code>.</p>
+          <pre><code>cmake -S coursework -B coursework/build
+cmake --build coursework/build
+./coursework/build/webserver</code></pre>
+        </li>
+        <li>
+          <h3>Открыть файл в браузере</h3>
+          <p>Зайти на <a href="http://127.0.0.1:8080/">http://127.0.0.1:8080/</a>.
+            Чтобы открыть свой файл, нужно положить его в <code>coursework/static</code>
+            и добавить имя файла к адресу. Например, <code>example.txt</code> будет доступен
+            по адресу <code>http://127.0.0.1:8080/example.txt</code>.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
