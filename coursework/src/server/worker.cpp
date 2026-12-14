@@ -105,7 +105,6 @@ void Worker::run()
         {
             set_accepting(true);
         }
-        // Handle client events before accept() can reuse a closed descriptor.
         if (listener_ready && _accepting)
             accept_clients();
     }

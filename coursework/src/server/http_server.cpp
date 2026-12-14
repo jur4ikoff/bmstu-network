@@ -62,7 +62,6 @@ void HttpServer::run()
 {
     try
     {
-        // The parent handles terminal interrupts and stops its workers with SIGTERM.
         if (std::signal(SIGINT, SIG_IGN) == SIG_ERR)
             check(-1, "signal(SIGINT)");
         check(sigprocmask(SIG_UNBLOCK, &signals, nullptr), "sigprocmask(SIG_UNBLOCK)");
