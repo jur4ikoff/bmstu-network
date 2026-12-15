@@ -13,13 +13,15 @@ RELEASE_DIR := $(NIR_DIR)release
 REPORT_DIR := $(NIR_DIR)report
 
 REPORT_SOURCES := $(wildcard $(REPORT_DIR)/*.tex $(REPORT_DIR)/*.bib $(REPORT_DIR)/*.bst $(REPORT_DIR)/img/*)
+REPORT_LISTING_SOURCES := $(NIR_DIR)../src/server/http_server.cpp \
+	$(NIR_DIR)../src/server/worker.cpp $(NIR_DIR)../src/http/http_handler.cpp
 
 .PHONY: all report clean
 all: report
 
 report: $(RELEASE_DIR)/report.pdf
 
-$(RELEASE_DIR)/report.pdf: $(REPORT_SOURCES) $(NIR_MAKEFILE)
+$(RELEASE_DIR)/report.pdf: $(REPORT_SOURCES) $(REPORT_LISTING_SOURCES) $(NIR_MAKEFILE)
 	mkdir -p "$(BUILD_DIR)/release" "$(RELEASE_DIR)"
 	cd "$(REPORT_DIR)" && TEXMFVAR="$(BUILD_DIR)/texmf-var" \
 		$(LATEXMK) $(LATEXFLAGS) -outdir="$(BUILD_DIR)" report.tex

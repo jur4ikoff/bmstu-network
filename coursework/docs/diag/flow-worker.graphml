@@ -1,0 +1,433 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:y="http://www.yworks.com/xml/graphml" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.yworks.com/xml/schema/graphml/1.1/ygraphml.xsd">
+  <key id="node" for="node" yfiles.type="nodegraphics" />
+  <key id="edge" for="edge" yfiles.type="edgegraphics" />
+  <graph id="G" edgedefault="directed">
+    <node id="start">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.terminator">
+          <y:Geometry x="160.0" y="9.0" width="280" height="34" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Начало</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="setup">
+      <data key="node">
+        <y:ShapeNode>
+          <y:Geometry x="160.0" y="52.5" width="280" height="47" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Настроить приём соединений
+и проверку сроков</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="wait_in">
+      <data key="node">
+        <y:ShapeNode>
+          <y:Geometry x="285.0" y="113.0" width="30" height="30" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">А</y:NodeLabel>
+          <y:Shape type="ellipse" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="wait">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.predefinedProcess">
+          <y:Geometry x="160.0" y="158.0" width="280" height="36" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Ожидать группу событий</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="wait_result">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.decision">
+          <y:Geometry x="160.0" y="212.0" width="280" height="74" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Получена
+группа событий?</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="log">
+      <data key="node">
+        <y:ShapeNode>
+          <y:Geometry x="495.0" y="225.5" width="280" height="47" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Записать ошибку</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="end">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.terminator">
+          <y:Geometry x="495.0" y="293.0" width="280" height="34" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Выход с ошибкой</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="next_in">
+      <data key="node">
+        <y:ShapeNode>
+          <y:Geometry x="285.0" y="299.0" width="30" height="30" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Б</y:NodeLabel>
+          <y:Shape type="ellipse" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="event">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.decision">
+          <y:Geometry x="160.0" y="337.0" width="280" height="76" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Есть следующее
+событие?</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="sys_check">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.decision">
+          <y:Geometry x="160.0" y="432.0" width="280" height="84" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Приём соединений
+или проверка сроков?</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="sys">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.predefinedProcess">
+          <y:Geometry x="470.0" y="450.5" width="280" height="47" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Отметить готовность к приёму
+или проверке сроков</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="read_check">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.decision">
+          <y:Geometry x="160.0" y="535.0" width="280" height="76" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Событие
+чтения?</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="read">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.predefinedProcess">
+          <y:Geometry x="470.0" y="549.5" width="280" height="47" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Прочитать запрос,
+подготовить ответ</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="write">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.predefinedProcess">
+          <y:Geometry x="160.0" y="624.5" width="280" height="47" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Передать часть HTTP-ответа</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="next">
+      <data key="node">
+        <y:ShapeNode>
+          <y:Geometry x="595.0" y="676.0" width="30" height="30" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Б</y:NodeLabel>
+          <y:Shape type="ellipse" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="service">
+      <data key="node">
+        <y:GenericNode configuration="com.yworks.flowchart.predefinedProcess">
+          <y:Geometry x="495.0" y="351.5" width="280" height="47" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">Проверить сроки, обработать
+приём новых соединений</y:NodeLabel>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="resume_events">
+      <data key="node">
+        <y:ShapeNode>
+          <y:Geometry x="800.0" y="360.0" width="30" height="30" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#000000" type="line" width="1.2" />
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Arial" fontSize="15" fontStyle="plain" modelName="internal" modelPosition="c" textColor="#000000" visible="true">А</y:NodeLabel>
+          <y:Shape type="ellipse" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <edge id="e0" source="start" target="setup">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="17.0" tx="0" ty="-23.5" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1" source="setup" target="wait_in">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.5" tx="0" ty="-15.0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2" source="wait_in" target="wait">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="15.0" tx="0" ty="-18.0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3" source="wait" target="wait_result">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="18.0" tx="0" ty="-37.0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4" source="wait_result" target="log">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="140.0" sy="0" tx="-140.0" ty="0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" fontFamily="Arial" fontSize="13" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true">Нет<y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0" />
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="12" distanceToCenter="true" position="left" ratio="0.45" segment="0" />
+            </y:ModelParameter>
+          </y:EdgeLabel>
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5" source="log" target="end">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.5" tx="0" ty="-17.0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e6" source="wait_result" target="next_in">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="37.0" tx="0" ty="-15.0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" fontFamily="Arial" fontSize="13" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true">Да<y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0" />
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="16" distanceToCenter="true" position="left" ratio="0.45" segment="0" />
+            </y:ModelParameter>
+          </y:EdgeLabel>
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e7" source="next_in" target="event">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="15.0" tx="0" ty="-38.0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e8" source="event" target="service">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="140.0" sy="0" tx="-140.0" ty="0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" fontFamily="Arial" fontSize="13" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true">Нет<y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0" />
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="12" distanceToCenter="true" position="left" ratio="0.45" segment="0" />
+            </y:ModelParameter>
+          </y:EdgeLabel>
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e9" source="event" target="sys_check">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="38.0" tx="0" ty="-42.0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" fontFamily="Arial" fontSize="13" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true">Да<y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0" />
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="16" distanceToCenter="true" position="left" ratio="0.45" segment="0" />
+            </y:ModelParameter>
+          </y:EdgeLabel>
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e10" source="sys_check" target="sys">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="140.0" sy="0" tx="-140.0" ty="0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" fontFamily="Arial" fontSize="13" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true">Да<y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0" />
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="12" distanceToCenter="true" position="left" ratio="0.45" segment="0" />
+            </y:ModelParameter>
+          </y:EdgeLabel>
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e11" source="sys_check" target="read_check">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="42.0" tx="0" ty="-38.0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" fontFamily="Arial" fontSize="13" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true">Нет<y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0" />
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="17" distanceToCenter="true" position="left" ratio="0.45" segment="0" />
+            </y:ModelParameter>
+          </y:EdgeLabel>
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e12" source="read_check" target="read">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="140.0" sy="0" tx="-140.0" ty="0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" fontFamily="Arial" fontSize="13" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true">Да<y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0" />
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="12" distanceToCenter="true" position="left" ratio="0.45" segment="0" />
+            </y:ModelParameter>
+          </y:EdgeLabel>
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e13" source="read_check" target="write">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="38.0" tx="0" ty="-23.5" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" fontFamily="Arial" fontSize="13" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true">Нет<y:LabelModel>
+              <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0" />
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartEdgeLabelModelParameter angle="0.0" distance="17" distanceToCenter="true" position="left" ratio="0.45" segment="0" />
+            </y:ModelParameter>
+          </y:EdgeLabel>
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e14" source="sys" target="next">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="140.0" sy="0" tx="0" ty="-15.0">
+            <y:Point x="770" y="474" />
+            <y:Point x="770" y="673" />
+            <y:Point x="610" y="673" />
+          </y:Path>
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e15" source="read" target="next">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.5" tx="0" ty="-15.0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e16" source="write" target="next">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.5" tx="-15.0" ty="0">
+            <y:Point x="300" y="691" />
+          </y:Path>
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e17" source="service" target="resume_events">
+      <data key="edge">
+        <y:PolyLineEdge>
+          <y:Path sx="140.0" sy="0" tx="-15.0" ty="0" />
+          <y:LineStyle color="#000000" type="line" width="1.2" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+  </graph>
+</graphml>
