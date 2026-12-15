@@ -1,0 +1,35 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "transport": "127.0.0.1",
+  "file_descriptor_soft_limit": 1048575,
+  "verified_file_mib": 128,
+  "verified_file_sha256": "a0b6524235d3832cd07d2c963fd7c1bfe95d2773fbd79533b2b3882de47f3ae0",
+  "verified_file_seconds": 0.072,
+  "simultaneous_responses": 1024,
+  "capacity_probe_attempted": 1088,
+  "capacity_probe_stop_reasons": [
+    "timed out waiting for response headers"
+  ],
+  "probe_limit": 1088,
+  "throughput_file_mib_per_connection": 16,
+  "throughput_wall_seconds": 0.0315,
+  "throughput_mib_per_second": 8130.37,
+  "per_connection_mib_per_second": [
+    511.14,
+    513.69,
+    512.94,
+    518.71,
+    524.12,
+    546.94,
+    543.32,
+    543.35,
+    543.63,
+    543.83,
+    524.79,
+    548.71,
+    553.93,
+    553.07,
+    565.36,
+    549.62
+  ]
+}

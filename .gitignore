@@ -68,5 +68,21 @@ vcpkg_installed/
 Testing/
 .cache/
 
+.build
 .DS_Store
 .vscode
+.DS_Store
+*.gz
+*.toc
+*.out
+*.log
+*.fls
+*.fdb_latexmk
+*.bbl
+*.aux
+*.blg
+*.bbl
+*.backup
+.DS_Store
+*.snm
+*.nav
