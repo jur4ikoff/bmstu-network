@@ -29,7 +29,10 @@
     basicstyle=\ttfamily\footnotesize\setstretch{1},
     aboveskip=.5\baselineskip,belowskip=.5\baselineskip}
 
+\Needspace{.85\textheight}
 \subsubsection{Работа родительского процесса}
+
+Родительский процесс создаёт рабочие процессы и ожидает их завершения или запроса на остановку. При ошибке запуска он останавливает уже созданные процессы.
 
 \noindent\begin{minipage}{\textwidth}
 \lstinputlisting[caption={Запуск и остановка рабочих процессов},
@@ -37,7 +40,10 @@
     {../../src/server/http_server.cpp}
 \end{minipage}
 
+\Needspace{.85\textheight}
 \subsubsection{Работа рабочего процесса}
+
+Рабочий процесс получает события готовности и вызывает обработку чтения или записи для соответствующего соединения. После обработки событий он проверяет сроки обслуживания и принимает новые соединения.
 
 \noindent\begin{minipage}{\textwidth}
 \lstinputlisting[caption={Получение и обработка событий},
@@ -45,7 +51,10 @@
     {../../src/server/worker.cpp}
 \end{minipage}
 
+\Needspace{.85\textheight}
 \subsubsection{Определение ресурса и формирование ответа}
+
+Сервер проверяет метод и путь запроса, затем определяет доступность файла в каталоге раздачи. По результату формируется HTTP-ответ с соответствующим кодом состояния.
 
 \noindent\begin{minipage}{\textwidth}
 \lstinputlisting[caption={Проверка запроса и подготовка ответа},
@@ -53,6 +62,7 @@
     {../../src/http/http_handler.cpp}
 \end{minipage}
 
+\Needspace{.85\textheight}
 \subsubsection{Передача ответа}
 
 \begin{samepage}
