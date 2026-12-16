@@ -18,9 +18,10 @@
 #include <system_error>
 #include <utility>
 
-Worker::Worker(const TcpListener &listener, const HttpHandler &handler, const EventLog &log)
+Worker::Worker(const TcpListener &listener, const HttpHandler &handler, const EventLog &log,
+               unsigned int max_connections)
     : _listener(listener), _handler(handler), _log(log), _queue(kqueue()),
-      _client_limit(client_limit())
+      _client_limit(client_limit(max_connections))
 {
     watch(_listener.fd(), EVFILT_READ, EV_ADD);
     struct kevent timer;
@@ -110,14 +111,14 @@ void Worker::run()
     }
 }
 
-std::size_t Worker::client_limit()
+std::size_t Worker::client_limit(unsigned int max_connections)
 {
     struct rlimit limits{};
     check(getrlimit(RLIMIT_NOFILE, &limits), "getrlimit(RLIMIT_NOFILE)");
     constexpr rlim_t reserved = 16;
     if (limits.rlim_cur < reserved + 2)
         throw std::runtime_error("File descriptor limit is too low");
-    return std::min<rlim_t>(256, (limits.rlim_cur - reserved) / 2);
+    return std::min<rlim_t>(max_connections, (limits.rlim_cur - reserved) / 2);
 }
 
 void Worker::expire_clients()

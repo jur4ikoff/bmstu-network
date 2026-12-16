@@ -18,6 +18,8 @@ struct Config
 
     ListenAddress host{"127.0.0.1", {htonl(INADDR_LOOPBACK)}};
     std::uint16_t port = 8080;
+    unsigned int workers = 4;
+    unsigned int worker_connections = 256;
     std::string root;
     std::string log = ".webserver.log";
 };
@@ -41,6 +43,16 @@ inline Config::ListenAddress parse_host(const char *value)
         throw std::invalid_argument("Invalid IPv4 address: " + host.text);
     return host;
 }
+
+inline unsigned int parse_positive(std::string_view value, const char *error)
+{
+    unsigned int number = 0;
+    const auto end = value.data() + value.size();
+    const auto result = std::from_chars(value.data(), end, number);
+    if (result.ec != std::errc{} || result.ptr != end || number == 0)
+        throw std::invalid_argument(error);
+    return number;
+}
 }
 
 inline Config parse_config(int argc, char **argv, const char *default_root)
@@ -61,10 +73,13 @@ inline Config parse_config(int argc, char **argv, const char *default_root)
     {
         bool host_set = false;
         bool port_set = false;
+        bool workers_set = false;
+        bool worker_connections_set = false;
         for (int i = 1; i < argc; ++i)
         {
             const std::string_view option(argv[i]);
-            if (option != "--host" && option != "--port" && option != "--root" && option != "--log")
+            if (option != "--host" && option != "--port" && option != "--root" &&
+                option != "--log" && option != "--workers" && option != "--worker-connections")
                 throw std::invalid_argument("Unknown option: " + std::string(option));
             if (++i == argc || argv[i][0] == '\0' || std::string_view(argv[i]).starts_with("--"))
                 throw std::invalid_argument("Missing value for " + std::string(option));
@@ -83,6 +98,21 @@ inline Config parse_config(int argc, char **argv, const char *default_root)
                     throw std::invalid_argument("--port can only be specified once");
                 config.port = config_detail::parse_port(value);
                 port_set = true;
+            }
+            else if (option == "--workers")
+            {
+                if (workers_set)
+                    throw std::invalid_argument("--workers can only be specified once");
+                config.workers = config_detail::parse_positive(value, "Worker count must be a positive integer");
+                workers_set = true;
+            }
+            else if (option == "--worker-connections")
+            {
+                if (worker_connections_set)
+                    throw std::invalid_argument("--worker-connections can only be specified once");
+                config.worker_connections = config_detail::parse_positive(
+                    value, "Connection limit per worker must be a positive integer");
+                worker_connections_set = true;
             }
             else if (option == "--root")
                 config.root = value;

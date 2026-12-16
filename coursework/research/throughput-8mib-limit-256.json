@@ -1,0 +1,390 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "transport": "127.0.0.1",
+  "throughput_file_mib_per_connection": 8,
+  "repeats": 3,
+  "client_processes": 4,
+  "worker_connections": 256,
+  "throughput_series": [
+    {
+      "workers": 1,
+      "points": [
+        {
+          "connections": 100,
+          "per_connection_median_mib_per_second": 82.42251832973973,
+          "aggregate_mib_per_second": [
+            7251.335831220176,
+            8163.2236568601775,
+            8175.337191781823
+          ]
+        },
+        {
+          "connections": 200,
+          "per_connection_median_mib_per_second": 38.2042907885761,
+          "aggregate_mib_per_second": [
+            7684.610741614989,
+            7453.594086055518,
+            7482.914973819707
+          ]
+        },
+        {
+          "connections": 300,
+          "per_connection_median_mib_per_second": 29.003472428153916,
+          "aggregate_mib_per_second": [
+            7590.570929352385,
+            7566.477630159091,
+            6835.057478026482
+          ]
+        },
+        {
+          "connections": 400,
+          "per_connection_median_mib_per_second": 27.816323393970144,
+          "aggregate_mib_per_second": [
+            7564.829262872296,
+            7252.788960361694,
+            7180.634283460389
+          ]
+        },
+        {
+          "connections": 500,
+          "per_connection_median_mib_per_second": 28.95382472213994,
+          "aggregate_mib_per_second": [
+            7425.623107063309,
+            6931.496024770239,
+            7517.01134892449
+          ]
+        },
+        {
+          "connections": 600,
+          "per_connection_median_mib_per_second": 28.29723798624159,
+          "aggregate_mib_per_second": [
+            7431.306857307074,
+            7449.640719770448,
+            6966.617872755261
+          ]
+        },
+        {
+          "connections": 700,
+          "per_connection_median_mib_per_second": 27.82115990345106,
+          "aggregate_mib_per_second": [
+            7218.725115216749,
+            6971.494942852318,
+            7179.472608841128
+          ]
+        },
+        {
+          "connections": 800,
+          "per_connection_median_mib_per_second": 27.541404628329943,
+          "aggregate_mib_per_second": [
+            5828.161219701395,
+            5793.285395452978,
+            5829.473333164111
+          ]
+        },
+        {
+          "connections": 900,
+          "per_connection_median_mib_per_second": 27.820919922213626,
+          "aggregate_mib_per_second": [
+            5900.930952015075,
+            5764.550347022341,
+            3541.587563936981
+          ]
+        },
+        {
+          "connections": 1000,
+          "per_connection_median_mib_per_second": 27.561099036363714,
+          "aggregate_mib_per_second": [
+            2014.9061710791048,
+            3780.428685269002,
+            3844.8550522746614
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 2,
+      "points": [
+        {
+          "connections": 100,
+          "per_connection_median_mib_per_second": 96.81159629955927,
+          "aggregate_mib_per_second": [
+            9282.941073071494,
+            9060.950498522003,
+            9256.558465917513
+          ]
+        },
+        {
+          "connections": 200,
+          "per_connection_median_mib_per_second": 46.0141654702562,
+          "aggregate_mib_per_second": [
+            8543.644578347283,
+            8817.959427642372,
+            8607.8930199753
+          ]
+        },
+        {
+          "connections": 300,
+          "per_connection_median_mib_per_second": 29.86198872196416,
+          "aggregate_mib_per_second": [
+            7976.606368334273,
+            8558.392305964417,
+            8162.287830397684
+          ]
+        },
+        {
+          "connections": 400,
+          "per_connection_median_mib_per_second": 21.903147430498322,
+          "aggregate_mib_per_second": [
+            7304.250375292218,
+            8353.07763791904,
+            7908.994658651522
+          ]
+        },
+        {
+          "connections": 500,
+          "per_connection_median_mib_per_second": 17.408915888823024,
+          "aggregate_mib_per_second": [
+            8283.509318965438,
+            7626.454358930229,
+            8454.098510283411
+          ]
+        },
+        {
+          "connections": 600,
+          "per_connection_median_mib_per_second": 15.77218339250128,
+          "aggregate_mib_per_second": [
+            8415.775541615752,
+            7763.488555928313,
+            8258.4830594897
+          ]
+        },
+        {
+          "connections": 700,
+          "per_connection_median_mib_per_second": 15.301804808367724,
+          "aggregate_mib_per_second": [
+            8161.137283505747,
+            7710.844700752185,
+            8169.210609758248
+          ]
+        },
+        {
+          "connections": 800,
+          "per_connection_median_mib_per_second": 15.531029231234106,
+          "aggregate_mib_per_second": [
+            7936.706009603041,
+            7814.58712059104,
+            7830.697069824395
+          ]
+        },
+        {
+          "connections": 900,
+          "per_connection_median_mib_per_second": 16.01443252369308,
+          "aggregate_mib_per_second": [
+            6642.899081093313,
+            6104.914869759523,
+            6587.376212352682
+          ]
+        },
+        {
+          "connections": 1000,
+          "per_connection_median_mib_per_second": 16.125266832950096,
+          "aggregate_mib_per_second": [
+            6977.6807977194085,
+            7009.957683466,
+            6979.496164902145
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 4,
+      "points": [
+        {
+          "connections": 100,
+          "per_connection_median_mib_per_second": 101.9098157100844,
+          "aggregate_mib_per_second": [
+            9665.274508165634,
+            9859.623608660611,
+            9683.554629324206
+          ]
+        },
+        {
+          "connections": 200,
+          "per_connection_median_mib_per_second": 46.88654504645568,
+          "aggregate_mib_per_second": [
+            9226.0985359346,
+            9031.294848257754,
+            9076.83612675531
+          ]
+        },
+        {
+          "connections": 300,
+          "per_connection_median_mib_per_second": 25.90803568822741,
+          "aggregate_mib_per_second": [
+            7327.663476441618,
+            6154.663477517244,
+            7265.666168261864
+          ]
+        },
+        {
+          "connections": 400,
+          "per_connection_median_mib_per_second": 22.370255846372032,
+          "aggregate_mib_per_second": [
+            8220.131716011214,
+            8444.395072817979,
+            8272.6795761576
+          ]
+        },
+        {
+          "connections": 500,
+          "per_connection_median_mib_per_second": 17.784470032230665,
+          "aggregate_mib_per_second": [
+            7741.249389365124,
+            8354.981595322632,
+            8504.073280173036
+          ]
+        },
+        {
+          "connections": 600,
+          "per_connection_median_mib_per_second": 14.438483053723779,
+          "aggregate_mib_per_second": [
+            8417.314679351257,
+            7743.871976487751,
+            8072.808892119724
+          ]
+        },
+        {
+          "connections": 700,
+          "per_connection_median_mib_per_second": 12.583720646623004,
+          "aggregate_mib_per_second": [
+            8369.588059685568,
+            7864.532495366509,
+            8248.836973172878
+          ]
+        },
+        {
+          "connections": 800,
+          "per_connection_median_mib_per_second": 10.59238900759243,
+          "aggregate_mib_per_second": [
+            8238.012926818836,
+            7442.64763770923,
+            8002.139321892575
+          ]
+        },
+        {
+          "connections": 900,
+          "per_connection_median_mib_per_second": 9.18525145918231,
+          "aggregate_mib_per_second": [
+            7724.610486692997,
+            7875.964136150342,
+            7595.073908867411
+          ]
+        },
+        {
+          "connections": 1000,
+          "per_connection_median_mib_per_second": 8.013612451179032,
+          "aggregate_mib_per_second": [
+            7615.0204190698605,
+            7253.34874482118,
+            7484.521947771492
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 8,
+      "points": [
+        {
+          "connections": 100,
+          "per_connection_median_mib_per_second": 93.89150178596822,
+          "aggregate_mib_per_second": [
+            9370.14571473101,
+            8202.022708977245,
+            7930.964286751107
+          ]
+        },
+        {
+          "connections": 200,
+          "per_connection_median_mib_per_second": 39.677703139160144,
+          "aggregate_mib_per_second": [
+            6152.652113630225,
+            7778.325841981133,
+            7752.11481084351
+          ]
+        },
+        {
+          "connections": 300,
+          "per_connection_median_mib_per_second": 25.646319049555377,
+          "aggregate_mib_per_second": [
+            7265.290433172507,
+            7391.39745816922,
+            7252.418676372431
+          ]
+        },
+        {
+          "connections": 400,
+          "per_connection_median_mib_per_second": 19.465418792914292,
+          "aggregate_mib_per_second": [
+            7477.86508116094,
+            6851.150552210042,
+            7352.009218048394
+          ]
+        },
+        {
+          "connections": 500,
+          "per_connection_median_mib_per_second": 15.929612546866814,
+          "aggregate_mib_per_second": [
+            7216.400537460938,
+            7410.491681500217,
+            6877.171641090642
+          ]
+        },
+        {
+          "connections": 600,
+          "per_connection_median_mib_per_second": 12.65316218192179,
+          "aggregate_mib_per_second": [
+            7233.220376380343,
+            7363.02425623118,
+            6801.699686364347
+          ]
+        },
+        {
+          "connections": 700,
+          "per_connection_median_mib_per_second": 10.914433394564082,
+          "aggregate_mib_per_second": [
+            7332.485438707206,
+            6746.503300972862,
+            7186.636196386982
+          ]
+        },
+        {
+          "connections": 800,
+          "per_connection_median_mib_per_second": 9.504889335164034,
+          "aggregate_mib_per_second": [
+            7018.3878130182475,
+            7143.25775521899,
+            7052.633347562536
+          ]
+        },
+        {
+          "connections": 900,
+          "per_connection_median_mib_per_second": 7.8972454849596385,
+          "aggregate_mib_per_second": [
+            5629.883999133544,
+            6516.6976384283125,
+            6697.018995364291
+          ]
+        },
+        {
+          "connections": 1000,
+          "per_connection_median_mib_per_second": 7.009119606728856,
+          "aggregate_mib_per_second": [
+            6395.235759138947,
+            6402.581305651464,
+            6781.875902830912
+          ]
+        }
+      ]
+    }
+  ]
+}

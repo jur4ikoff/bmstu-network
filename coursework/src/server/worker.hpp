@@ -14,11 +14,12 @@ class TcpListener;
 class Worker
 {
 public:
-    Worker(const TcpListener &listener, const HttpHandler &handler, const EventLog &log);
+    Worker(const TcpListener &listener, const HttpHandler &handler, const EventLog &log,
+           unsigned int max_connections);
     void run();
 
 private:
-    static std::size_t client_limit();
+    static std::size_t client_limit(unsigned int max_connections);
     void expire_clients();
     void watch(int fd, short filter, unsigned short flags);
     void set_accepting(bool enabled);

@@ -15,7 +15,8 @@
 
 HttpServer::HttpServer(const Config &config)
     : _listener(config.host, config.port), _log(config.log.c_str()),
-      _handler(config.root.c_str(), _log) {}
+      _handler(config.root.c_str(), _log), _worker_count(config.workers),
+      _worker_connections(config.worker_connections) {}
 
 void HttpServer::run()
 {
@@ -32,7 +33,7 @@ void HttpServer::run()
     child_action.sa_flags = SA_NOCLDSTOP;
     check(sigaction(SIGCHLD, &child_action, nullptr), "sigaction(SIGCHLD)");
 
-    Workers workers{};
+    Workers workers(_worker_count);
     _log.write("server started");
     try
     {
@@ -66,7 +67,7 @@ void HttpServer::run()
             check(-1, "signal(SIGINT)");
         check(sigprocmask(SIG_UNBLOCK, &signals, nullptr), "sigprocmask(SIG_UNBLOCK)");
 
-        Worker worker(_listener, _handler, _log);
+        Worker worker(_listener, _handler, _log, _worker_connections);
         _log.write("worker started");
         worker.run();
         _exit(0);

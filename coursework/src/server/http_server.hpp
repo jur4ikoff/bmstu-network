@@ -6,8 +6,8 @@
 
 #include <sys/types.h>
 
-#include <array>
 #include <csignal>
+#include <vector>
 
 struct Config;
 
@@ -18,7 +18,7 @@ public:
     void run();
 
 private:
-    using Workers = std::array<pid_t, 4>;
+    using Workers = std::vector<pid_t>;
 
     [[noreturn]] void run_worker(const sigset_t &signals) const;
     static void wait_for_shutdown(const sigset_t &signals, Workers &workers);
@@ -27,4 +27,6 @@ private:
     TcpListener _listener;
     EventLog _log;
     HttpHandler _handler;
+    unsigned int _worker_count;
+    unsigned int _worker_connections;
 };

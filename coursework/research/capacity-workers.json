@@ -1,0 +1,113 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "transport": "127.0.0.1",
+  "file_mib": 128,
+  "probe_limit": 2112,
+  "worker_connections": 256,
+  "capacity_series": [
+    {
+      "workers": 1,
+      "runs": [
+        {
+          "responses": 257,
+          "attempts": 320,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        },
+        {
+          "responses": 256,
+          "attempts": 320,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        },
+        {
+          "responses": 256,
+          "attempts": 320,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 2,
+      "runs": [
+        {
+          "responses": 512,
+          "attempts": 576,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        },
+        {
+          "responses": 512,
+          "attempts": 576,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        },
+        {
+          "responses": 512,
+          "attempts": 576,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 4,
+      "runs": [
+        {
+          "responses": 1024,
+          "attempts": 1088,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        },
+        {
+          "responses": 1024,
+          "attempts": 1088,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        },
+        {
+          "responses": 1024,
+          "attempts": 1088,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 8,
+      "runs": [
+        {
+          "responses": 1942,
+          "attempts": 1984,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        },
+        {
+          "responses": 1944,
+          "attempts": 1984,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        },
+        {
+          "responses": 2003,
+          "attempts": 2048,
+          "stop_reasons": [
+            "timed out waiting for response headers"
+          ]
+        }
+      ]
+    }
+  ]
+}

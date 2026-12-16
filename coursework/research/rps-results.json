@@ -1,0 +1,749 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "transport": "127.0.0.1",
+  "file_bytes": 4096,
+  "requests": 1500,
+  "worker_connections": 256,
+  "rps_series": [
+    {
+      "workers": 1,
+      "points": [
+        {
+          "connections": 1,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.148431292
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.137236625
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.137496417
+            }
+          ]
+        },
+        {
+          "connections": 4,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.052421083
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.053288167
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.053072959
+            }
+          ]
+        },
+        {
+          "connections": 16,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035845792
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035917292
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.036387583
+            }
+          ]
+        },
+        {
+          "connections": 32,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.039467459
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035441459
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.036083209
+            }
+          ]
+        },
+        {
+          "connections": 64,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.0361705
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.056802833
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035017833
+            }
+          ]
+        },
+        {
+          "connections": 128,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.033890417
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035356625
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035150583
+            }
+          ]
+        },
+        {
+          "connections": 256,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.047754167
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.05213775
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.043077209
+            }
+          ]
+        },
+        {
+          "connections": 512,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.075805
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.052023875
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.081557833
+            }
+          ]
+        },
+        {
+          "connections": 1024,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.072945584
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.074497709
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.079285208
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 2,
+      "points": [
+        {
+          "connections": 1,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.146604375
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.138859333
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.142577041
+            }
+          ]
+        },
+        {
+          "connections": 4,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.05061325
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.0487405
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.050227834
+            }
+          ]
+        },
+        {
+          "connections": 16,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035918958
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.036105875
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035900208
+            }
+          ]
+        },
+        {
+          "connections": 32,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035360416
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.037373042
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035897375
+            }
+          ]
+        },
+        {
+          "connections": 64,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.067597708
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.0351675
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.034461208
+            }
+          ]
+        },
+        {
+          "connections": 128,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.03645525
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035079792
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.035071583
+            }
+          ]
+        },
+        {
+          "connections": 256,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.048297625
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.053113334
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.056908333
+            }
+          ]
+        },
+        {
+          "connections": 512,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.089131333
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.051666708
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.052135083
+            }
+          ]
+        },
+        {
+          "connections": 1024,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.058150167
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.072690709
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.080637
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 4,
+      "points": [
+        {
+          "connections": 1,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.146539375
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.149679416
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.14969025
+            }
+          ]
+        },
+        {
+          "connections": 4,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.076178958
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.052938708
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.05375175
+            }
+          ]
+        },
+        {
+          "connections": 16,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.044149167
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.041654083
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.039818917
+            }
+          ]
+        },
+        {
+          "connections": 32,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.038480166
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.040110791
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.040646959
+            }
+          ]
+        },
+        {
+          "connections": 64,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.042866625
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.038587792
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.038368333
+            }
+          ]
+        },
+        {
+          "connections": 128,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.039452834
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.038390167
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.039172792
+            }
+          ]
+        },
+        {
+          "connections": 256,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.0457655
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.063375792
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.051515917
+            }
+          ]
+        },
+        {
+          "connections": 512,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.114743125
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.054474959
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.053863
+            }
+          ]
+        },
+        {
+          "connections": 1024,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.073430084
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.048423375
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.048367625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 8,
+      "points": [
+        {
+          "connections": 1,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.16356375
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.155182916
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.15738075
+            }
+          ]
+        },
+        {
+          "connections": 4,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.060950208
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.060086667
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.060962583
+            }
+          ]
+        },
+        {
+          "connections": 16,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.047816875
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.050617042
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.049511375
+            }
+          ]
+        },
+        {
+          "connections": 32,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.045301125
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.04476275
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.078062
+            }
+          ]
+        },
+        {
+          "connections": 64,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.588586708
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.042722584
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.0440235
+            }
+          ]
+        },
+        {
+          "connections": 128,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.043384083
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.046560666
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.04421375
+            }
+          ]
+        },
+        {
+          "connections": 256,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.048959
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.045880083
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.747347917
+            }
+          ]
+        },
+        {
+          "connections": 512,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.11309725
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.077014333
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.051286416
+            }
+          ]
+        },
+        {
+          "connections": 1024,
+          "runs": [
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.066598083
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.292648667
+            },
+            {
+              "completed": 1500,
+              "failed": 0,
+              "seconds": 0.083327292
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
